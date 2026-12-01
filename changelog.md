@@ -1,5 +1,23 @@
 # Changelog
 
+## Version v0.0.32
+**Date :** 2026-12-01
+
+**Author :** jlkoeck
+
+### Changes
+- 135b7da - Update characteristic C-271 (jlkoeck)
+- d757698 - Update characteristic C-271 (jlkoeck)
+- e92a364 - Update characteristic C-271 (jlkoeck)
+- 15da613 - Update characteristic C-271 (jlkoeck)
+
+
+### Files
+- characteristics/C-271.yml
+- embeddings/C-271.json
+- translations/de/C-271.yml
+- translations/fr/C-271.yml
+
 ## Version v0.0.31
 **Date :** 2026-11-25
 
