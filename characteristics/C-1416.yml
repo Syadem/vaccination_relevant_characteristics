@@ -1,0 +1,11 @@
+---
+id: 1416
+label: Date of last CAR-T cell administration
+description:
+type: boolean
+deprecated: false
+tags:
+- Treatment
+codes:
+- nomenclature: SYADEM
+  code: 123890c8-ed79-4451-ba34-1e365f9eccf2
