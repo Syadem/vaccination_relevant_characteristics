@@ -1,5 +1,17 @@
 # Changelog
 
+## Version v0.0.34
+**Date :** 2026-12-15
+
+**Author :** jbrunetaud
+
+### Changes
+- fe9f3e0 - Update characteristic C-1416 (jbrunetaud)
+
+
+### Files
+- characteristics/C-1416.yml
+
 ## Version v0.0.33
 **Date :** 2026-12-14
 
