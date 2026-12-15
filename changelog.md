@@ -1,5 +1,27 @@
 # Changelog
 
+## Version v0.0.33
+**Date :** 2026-12-14
+
+**Author :** jbrunetaud
+
+### Changes
+- 6c920dd - Create characteristic C-1416 (jbrunetaud)
+- fcb7160 - Update characteristic C-271 (jbrunetaud)
+
+
+### Files
+- characteristics/C-1416.yml
+- characteristics/C-271.yml
+- embeddings/C-1416.json
+- embeddings/C-271.json
+- translations/de/C-1416.yml
+- translations/fr/C-1416.yml
+- translations/fr/C-271.yml
+- translations/gr/C-1416.yml
+- translations/lv/C-1416.yml
+- translations/pl/C-1416.yml
+
 ## Version v0.0.32
 **Date :** 2026-12-01
 
@@ -12446,6 +12468,7 @@
 - characteristics/C-1413.yml
 - characteristics/C-1414.yml
 - characteristics/C-1415.yml
+- characteristics/C-1416.yml
 - characteristics/C-142.yml
 - characteristics/C-143.yml
 - characteristics/C-144.yml
@@ -14037,6 +14060,7 @@
 - embeddings/C-1413.json
 - embeddings/C-1414.json
 - embeddings/C-1415.json
+- embeddings/C-1416.json
 - embeddings/C-142.json
 - embeddings/C-143.json
 - embeddings/C-144.json
@@ -14960,6 +14984,7 @@
 - translations/de/C-1413.yml
 - translations/de/C-1414.yml
 - translations/de/C-1415.yml
+- translations/de/C-1416.yml
 - translations/de/C-142.yml
 - translations/de/C-143.yml
 - translations/de/C-144.yml
@@ -15879,6 +15904,7 @@
 - translations/fr/C-1413.yml
 - translations/fr/C-1414.yml
 - translations/fr/C-1415.yml
+- translations/fr/C-1416.yml
 - translations/fr/C-142.yml
 - translations/fr/C-143.yml
 - translations/fr/C-144.yml
@@ -16798,6 +16824,7 @@
 - translations/gr/C-1413.yml
 - translations/gr/C-1414.yml
 - translations/gr/C-1415.yml
+- translations/gr/C-1416.yml
 - translations/gr/C-142.yml
 - translations/gr/C-143.yml
 - translations/gr/C-144.yml
@@ -17717,6 +17744,7 @@
 - translations/lv/C-1413.yml
 - translations/lv/C-1414.yml
 - translations/lv/C-1415.yml
+- translations/lv/C-1416.yml
 - translations/lv/C-142.yml
 - translations/lv/C-143.yml
 - translations/lv/C-144.yml
@@ -18636,6 +18664,7 @@
 - translations/pl/C-1413.yml
 - translations/pl/C-1414.yml
 - translations/pl/C-1415.yml
+- translations/pl/C-1416.yml
 - translations/pl/C-142.yml
 - translations/pl/C-143.yml
 - translations/pl/C-144.yml
