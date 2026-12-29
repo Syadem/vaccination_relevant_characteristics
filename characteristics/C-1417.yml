@@ -1,0 +1,10 @@
+---
+id: 1417
+label: Occupational exposure to tick bites
+description:
+type: boolean
+deprecated: false
+tags: []
+codes:
+- nomenclature: SYADEM
+  code: b0b7ea5e-2ca0-4d99-a20a-15f23f28b4ab
