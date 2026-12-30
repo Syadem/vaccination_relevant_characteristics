@@ -1,0 +1,12 @@
+---
+id: 1421
+label: No risk factors for tick-borne encephalitis
+description:
+type: boolean
+deprecated: false
+tags:
+- Tick-borne encephalitis
+- Exposure
+codes:
+- nomenclature: SYADEM
+  code: ac3cf51d-ddb0-40d3-aab3-7f28f262c955
