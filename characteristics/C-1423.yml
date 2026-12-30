@@ -1,0 +1,12 @@
+---
+id: 1423
+label: Prolonged exposure to ticks
+description:
+type: boolean
+deprecated: false
+tags:
+- Tick-borne encephalitis
+- Exposure
+codes:
+- nomenclature: SYADEM
+  code: 1b7b7ad3-438b-47e0-b31f-530f2f7df56d
