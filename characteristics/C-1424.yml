@@ -1,0 +1,12 @@
+---
+id: 1424
+label: Exposure to ticks that is difficult to avoid
+description:
+type: boolean
+deprecated: false
+tags:
+- Tick-borne encephalitis
+- Exposure
+codes:
+- nomenclature: SYADEM
+  code: 604b8347-b582-4f62-86b7-40ef5a1a8ff0
