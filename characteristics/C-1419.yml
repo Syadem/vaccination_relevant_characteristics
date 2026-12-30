@@ -1,0 +1,12 @@
+---
+id: 1419
+label: Engaging in outdoor activities in forests, forest edges, scrubland, meadows, or tall grass during the period of vector activity (generally from May to October)
+description:
+type: boolean
+deprecated: false
+tags:
+- Tick-borne encephalitis
+- Exposure
+codes:
+- nomenclature: SYADEM
+  code: a3f90655-9e12-4bcc-83bc-f667ed65b876
