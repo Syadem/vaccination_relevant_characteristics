@@ -1,0 +1,12 @@
+---
+id: 1418
+label: Residence or accommodation located on the edge of a forest or in an environment conducive to ticks
+description:
+type: boolean
+deprecated: false
+tags:
+- Tick-borne encephalitis
+- Exposure
+codes:
+- nomenclature: SYADEM
+  code: 1a65d48c-db90-4c68-bd4a-72fb54ef8023
