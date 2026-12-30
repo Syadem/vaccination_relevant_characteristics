@@ -1,0 +1,12 @@
+---
+id: 1422
+label: Frequent or repeated exposure to ticks
+description:
+type: boolean
+deprecated: false
+tags:
+- Tick-borne encephalitis
+- Exposure
+codes:
+- nomenclature: SYADEM
+  code: b959624d-2a7f-45ce-8886-f6fc77c2705d
