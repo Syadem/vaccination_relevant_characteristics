@@ -1,0 +1,12 @@
+---
+id: 1420
+label: History of tick bites in a region where the tick-borne encephalitis virus is actively circulating (Grand Est, Auvergne-Rhône-Alpes, and Bourgogne-Franche-Comté)
+description:
+type: boolean
+deprecated: false
+tags:
+- Tick-borne encephalitis
+- Exposure
+codes:
+- nomenclature: SYADEM
+  code: 90626e51-b360-45a6-bc81-5d38adef3dee
