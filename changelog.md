@@ -1,5 +1,71 @@
 # Changelog
 
+## Version v0.0.36
+**Date :** 2026-12-30
+
+**Author :** jbrunetaud
+
+### Changes
+- a161adf - Create characteristic C-1424 (jbrunetaud)
+- 751a6b6 - Create characteristic C-1423 (jbrunetaud)
+- 3387a1f - Create characteristic C-1422 (jbrunetaud)
+- 63c09a9 - Create characteristic C-1421 (jbrunetaud)
+- 2d88c21 - Create characteristic C-1420 (jbrunetaud)
+- cf4cf3a - Create characteristic C-1419 (jbrunetaud)
+- 845d5c2 - Create characteristic C-1418 (jbrunetaud)
+
+
+### Files
+- characteristics/C-1418.yml
+- characteristics/C-1419.yml
+- characteristics/C-1420.yml
+- characteristics/C-1421.yml
+- characteristics/C-1422.yml
+- characteristics/C-1423.yml
+- characteristics/C-1424.yml
+- embeddings/C-1418.json
+- embeddings/C-1419.json
+- embeddings/C-1420.json
+- embeddings/C-1421.json
+- embeddings/C-1422.json
+- embeddings/C-1423.json
+- embeddings/C-1424.json
+- translations/de/C-1418.yml
+- translations/de/C-1419.yml
+- translations/de/C-1420.yml
+- translations/de/C-1421.yml
+- translations/de/C-1422.yml
+- translations/de/C-1423.yml
+- translations/de/C-1424.yml
+- translations/fr/C-1418.yml
+- translations/fr/C-1419.yml
+- translations/fr/C-1420.yml
+- translations/fr/C-1421.yml
+- translations/fr/C-1422.yml
+- translations/fr/C-1423.yml
+- translations/fr/C-1424.yml
+- translations/gr/C-1418.yml
+- translations/gr/C-1419.yml
+- translations/gr/C-1420.yml
+- translations/gr/C-1421.yml
+- translations/gr/C-1422.yml
+- translations/gr/C-1423.yml
+- translations/gr/C-1424.yml
+- translations/lv/C-1418.yml
+- translations/lv/C-1419.yml
+- translations/lv/C-1420.yml
+- translations/lv/C-1421.yml
+- translations/lv/C-1422.yml
+- translations/lv/C-1423.yml
+- translations/lv/C-1424.yml
+- translations/pl/C-1418.yml
+- translations/pl/C-1419.yml
+- translations/pl/C-1420.yml
+- translations/pl/C-1421.yml
+- translations/pl/C-1422.yml
+- translations/pl/C-1423.yml
+- translations/pl/C-1424.yml
+
 ## Version v0.0.35
 **Date :** 2026-12-29
 
@@ -12509,7 +12575,14 @@
 - characteristics/C-1415.yml
 - characteristics/C-1416.yml
 - characteristics/C-1417.yml
+- characteristics/C-1418.yml
+- characteristics/C-1419.yml
 - characteristics/C-142.yml
+- characteristics/C-1420.yml
+- characteristics/C-1421.yml
+- characteristics/C-1422.yml
+- characteristics/C-1423.yml
+- characteristics/C-1424.yml
 - characteristics/C-143.yml
 - characteristics/C-144.yml
 - characteristics/C-145.yml
@@ -14102,7 +14175,14 @@
 - embeddings/C-1415.json
 - embeddings/C-1416.json
 - embeddings/C-1417.json
+- embeddings/C-1418.json
+- embeddings/C-1419.json
 - embeddings/C-142.json
+- embeddings/C-1420.json
+- embeddings/C-1421.json
+- embeddings/C-1422.json
+- embeddings/C-1423.json
+- embeddings/C-1424.json
 - embeddings/C-143.json
 - embeddings/C-144.json
 - embeddings/C-145.json
@@ -15027,7 +15107,14 @@
 - translations/de/C-1415.yml
 - translations/de/C-1416.yml
 - translations/de/C-1417.yml
+- translations/de/C-1418.yml
+- translations/de/C-1419.yml
 - translations/de/C-142.yml
+- translations/de/C-1420.yml
+- translations/de/C-1421.yml
+- translations/de/C-1422.yml
+- translations/de/C-1423.yml
+- translations/de/C-1424.yml
 - translations/de/C-143.yml
 - translations/de/C-144.yml
 - translations/de/C-145.yml
@@ -15948,7 +16035,14 @@
 - translations/fr/C-1415.yml
 - translations/fr/C-1416.yml
 - translations/fr/C-1417.yml
+- translations/fr/C-1418.yml
+- translations/fr/C-1419.yml
 - translations/fr/C-142.yml
+- translations/fr/C-1420.yml
+- translations/fr/C-1421.yml
+- translations/fr/C-1422.yml
+- translations/fr/C-1423.yml
+- translations/fr/C-1424.yml
 - translations/fr/C-143.yml
 - translations/fr/C-144.yml
 - translations/fr/C-145.yml
@@ -16869,7 +16963,14 @@
 - translations/gr/C-1415.yml
 - translations/gr/C-1416.yml
 - translations/gr/C-1417.yml
+- translations/gr/C-1418.yml
+- translations/gr/C-1419.yml
 - translations/gr/C-142.yml
+- translations/gr/C-1420.yml
+- translations/gr/C-1421.yml
+- translations/gr/C-1422.yml
+- translations/gr/C-1423.yml
+- translations/gr/C-1424.yml
 - translations/gr/C-143.yml
 - translations/gr/C-144.yml
 - translations/gr/C-145.yml
@@ -17790,7 +17891,14 @@
 - translations/lv/C-1415.yml
 - translations/lv/C-1416.yml
 - translations/lv/C-1417.yml
+- translations/lv/C-1418.yml
+- translations/lv/C-1419.yml
 - translations/lv/C-142.yml
+- translations/lv/C-1420.yml
+- translations/lv/C-1421.yml
+- translations/lv/C-1422.yml
+- translations/lv/C-1423.yml
+- translations/lv/C-1424.yml
 - translations/lv/C-143.yml
 - translations/lv/C-144.yml
 - translations/lv/C-145.yml
@@ -18711,7 +18819,14 @@
 - translations/pl/C-1415.yml
 - translations/pl/C-1416.yml
 - translations/pl/C-1417.yml
+- translations/pl/C-1418.yml
+- translations/pl/C-1419.yml
 - translations/pl/C-142.yml
+- translations/pl/C-1420.yml
+- translations/pl/C-1421.yml
+- translations/pl/C-1422.yml
+- translations/pl/C-1423.yml
+- translations/pl/C-1424.yml
 - translations/pl/C-143.yml
 - translations/pl/C-144.yml
 - translations/pl/C-145.yml
