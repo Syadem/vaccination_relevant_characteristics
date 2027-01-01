@@ -1,7 +1,7 @@
 ---
 id: 1423
-label: Prolonged exposure to ticks
-description:
+label: No significant exposure to ticks
+description: "No exposure to ticks, or exposure that does not meet any of the following criteria: frequent or repeated occurrence, significant duration, or difficulty in avoiding the exposure."
 type: boolean
 deprecated: false
 tags:
