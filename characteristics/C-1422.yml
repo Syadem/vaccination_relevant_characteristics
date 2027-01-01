@@ -1,7 +1,7 @@
 ---
 id: 1422
-label: Frequent or repeated exposure to ticks
-description:
+label: Significant exposure to ticks
+description: Frequent or repeated exposure to ticks, of significant duration or difficult to avoid.
 type: boolean
 deprecated: false
 tags:
