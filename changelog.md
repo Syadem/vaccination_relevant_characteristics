@@ -1,5 +1,39 @@
 # Changelog
 
+## Version v0.0.37
+**Date :** 2027-01-01
+
+**Author :** jbrunetaud
+
+### Changes
+- c6f68c1 - Update characteristic C-1424 (jbrunetaud)
+- bbe76f9 - Update characteristic C-1423 (jbrunetaud)
+- 826d4cf - Update characteristic C-1422 (jbrunetaud)
+
+
+### Files
+- characteristics/C-1422.yml
+- characteristics/C-1423.yml
+- characteristics/C-1424.yml
+- embeddings/C-1422.json
+- embeddings/C-1423.json
+- embeddings/C-1424.json
+- translations/de/C-1422.yml
+- translations/de/C-1423.yml
+- translations/de/C-1424.yml
+- translations/fr/C-1422.yml
+- translations/fr/C-1423.yml
+- translations/fr/C-1424.yml
+- translations/gr/C-1422.yml
+- translations/gr/C-1423.yml
+- translations/gr/C-1424.yml
+- translations/lv/C-1422.yml
+- translations/lv/C-1423.yml
+- translations/lv/C-1424.yml
+- translations/pl/C-1422.yml
+- translations/pl/C-1423.yml
+- translations/pl/C-1424.yml
+
 ## Version v0.0.36
 **Date :** 2026-12-30
 
